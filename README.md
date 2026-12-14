@@ -36,7 +36,9 @@ Next up: **Galaxy Brain** for two accepted answers and **Starstruck** for 16 sta
 
 ## A year of contributions
 
-[![Blue snake weaving through my contribution graph](./snake.svg)](https://github.com/jasrasr)
+[![Play Contribution Snake](./snake.svg)](https://jasrasr.github.io/snake/)
+
+**[▶ Play Contribution Snake](https://jasrasr.github.io/snake/)** · Use arrow keys, WASD or swipe. Each green square is a day of GitHub contributions.
 
 *Contribution snapshot · 2025-12-14 to 2026-12-14*
 
