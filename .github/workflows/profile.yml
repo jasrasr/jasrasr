@@ -1,0 +1,58 @@
+name: Refresh profile
+on:
+  schedule:
+    - cron: '37 12 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: refresh-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'jasrasr/jasrasr' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Update public activity and Monday features
+        id: data
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || $(date -u +%u) == 1 ]]; then
+            python3 .github/refresh.py --weekly
+          else
+            python3 .github/refresh.py
+          fi
+      - name: Generate contribution snake
+        id: snake
+        continue-on-error: true
+        uses: Platane/snk/svg-only@d8f6715049803e982ee5ff501b6b9b7d5deeb09b # v3
+        with:
+          github_user_name: jasrasr
+          outputs: fresh.svg
+      - name: Commit changed sections and animation
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SNAKE: ${{ steps.snake.outcome }}
+        run: |
+          if [[ "$SNAKE" == success ]] && grep -q '<svg' fresh.svg; then
+            mv fresh.svg snake.svg
+          fi
+          git add -- README.md snake.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Refresh public profile activity and contribution snake"
+          gh auth setup-git
+          git push origin HEAD:main
+      - name: Report incomplete refresh
+        if: steps.data.outcome != 'success' || steps.snake.outcome != 'success'
+        run: exit 1
