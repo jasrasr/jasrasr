@@ -1,6 +1,6 @@
 # Hi, I’m Jason Lamb 👋
 
-I write PowerShell scripts for IT work and build WordPress tools. If I have to do something twice, the second time usually involves a script.
+I write PowerShell scripts for IT work and love building techy tools with the help of AI. If I have to do something twice, the second time usually involves a script.
 
 ![Animated PowerShell prompt cycling through Get-JasonLamb, git-update-all and Get-Coffee -Refill](https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&color=3995D5&width=560&lines=PS%3E+Get-JasonLamb;PS%3E+git-update-all;PS%3E+Get-Coffee+-Refill)
 
