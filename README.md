@@ -29,7 +29,7 @@ LastError    : Forgot to automate the coffee
 ## Public activity
 
 <!-- stats:start -->
-**13 public repositories** · **2 stars** · **1 fork**
+**15 public repositories** · **2 stars** · **1 fork**
 
 Personal repositories only. Excludes forks and work projects.
 <!-- stats:end -->
@@ -55,11 +55,11 @@ Personal repositories only. Excludes forks and work projects.
 ## Recently updated projects
 
 <!-- projects:start -->
-- 2026-12-20 · [website](https://github.com/jasrasr/website) · PHP
+- 2026-12-21 · [website](https://github.com/jasrasr/website) · PHP
+- 2026-12-21 · [jeremy](https://github.com/jasrasr/jeremy) · HTML
+- 2026-12-21 · [ball-2-games](https://github.com/jasrasr/ball-2-games) · JavaScript
 - 2026-12-18 · [jl-wp-updater](https://github.com/jasrasr/jl-wp-updater) · PHP
 - 2026-12-18 · [jasrasr.github.io](https://github.com/jasrasr/jasrasr.github.io) · HTML
-- 2026-12-17 · [jl-wp-theme-dark](https://github.com/jasrasr/jl-wp-theme-dark) · PHP
-- 2026-12-17 · [powershell](https://github.com/jasrasr/powershell) · PowerShell
 <!-- projects:end -->
 
 ## Featured PowerShell modules
@@ -72,7 +72,7 @@ Personal repositories only. Excludes forks and work projects.
 
 <!-- plugins:start -->
 - [JL WP Plugins Pack](https://github.com/jasrasr/jl-wp-plugins-pack) · v1.5.9
-- [JL WP Updater](https://github.com/jasrasr/jl-wp-updater) · v1.2.0
+- [JL WP Updater](https://github.com/jasrasr/jl-wp-updater) · v1.2.1
 <!-- plugins:end -->
 
 ## Achievement hunt
