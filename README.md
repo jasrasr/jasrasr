@@ -34,6 +34,8 @@ LastError    : Forgot to automate the coffee
 Personal repositories only. Excludes forks and work projects.
 <!-- stats:end -->
 
+![GitHub Profile Stats](assets/stats.svg)
+
 ## Latest blog posts
 
 <!-- posts:start -->
