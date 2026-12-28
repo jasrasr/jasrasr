@@ -67,14 +67,14 @@ Personal repositories only. Excludes forks and work projects.
 ## Featured PowerShell modules
 
 <!-- modules:start -->
-- [GitUpdate](https://github.com/jasrasr/powershell/tree/main/Modules/GitUpdate) · v1.8.0
+- [GitUpdate](https://github.com/jasrasr/powershell/tree/main/Modules/GitUpdate) · v1.10.0
 <!-- modules:end -->
 
 ## Featured WordPress plugins
 
 <!-- plugins:start -->
 - [JL WP Plugins Pack](https://github.com/jasrasr/jl-wp-plugins-pack) · v1.5.9
-- [JL WP Updater](https://github.com/jasrasr/jl-wp-updater) · v1.2.1
+- [JL WP Updater](https://github.com/jasrasr/jl-wp-updater) · v1.2.3
 <!-- plugins:end -->
 
 ## Achievement hunt
